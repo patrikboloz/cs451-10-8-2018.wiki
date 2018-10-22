@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/patrikboloz/cs451-10-8-2018/master/Grocery%20Getter%20Diagram.png)
